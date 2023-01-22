@@ -1,3 +1,9 @@
+### Conditional Breakpoint
+https://help.x64dbg.com/en/latest/introduction/ConditionalBreakpoint.html
+### Conditional Tracing
+https://help.x64dbg.com/en/latest/introduction/ConditionalTracing.html
+### コマンド（Conditionalの指定で利用できる）
+https://help.x64dbg.com/en/latest/introduction/Expression-functions.html
 ## トレースログの出力
 
 ## ユーザーコードのみの詳細トレースログの出力（DLLライブラリのコードは出力したくない場合）
