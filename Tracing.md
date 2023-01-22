@@ -9,6 +9,7 @@ https://help.x64dbg.com/en/latest/introduction/Expression-functions.html
 ## ユーザーコードのみの詳細トレースログの出力（DLLライブラリのコードは出力したくない場合）
 * 詳細トレースの「Log Condition」欄に「mod.user(cip)」を入力する。(mod.user(cip)はユーザコードの場合に1を返すコマンド)
 ![image](https://user-images.githubusercontent.com/110430286/213902382-8e87bdef-6cda-4f25-8136-69846bedaabc.png)
+* インポートしたDLLの関数呼び出しは、シンボルタブからインポートしてる一覧をエクスポートしてIATのアドレスを名前に置換する（ツールなどで）ことで判別できるようになる
 
 ## トレースのカバレッジ分析
 * トレースしたいコードまで移動して、以下のメニューからカバレッジを有効にする（とりあえずバイトを選んでおく）
